@@ -46,5 +46,11 @@
     "versionCode": 140002,
     "versionName": "14.0.2",
     "url": "https://t.me/droidmodhub/24"
+  },
+  "org.schabi.newpipe": {
+    "appName": "NewPipe",
+    "versionCode": 1017,
+    "versionName": "0.29.3",
+    "url": "https://t.me/droidmodhub/26"
   }
 }
