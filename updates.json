@@ -22,5 +22,11 @@
     "versionCode": 2026112001,
     "versionName": "2.2.1",
     "url": "https://t.me/droidmodhub/16"
+  },
+  "com.lyrebirdstudio.toonart": {
+    "appName": "ToonArt",
+    "versionCode": 2049,
+    "versionName": "2.0.4.9",
+    "url": "https://t.me/droidmodhub/18"
   }
 }
