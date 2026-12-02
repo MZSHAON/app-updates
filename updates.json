@@ -82,5 +82,11 @@
     "versionCode": 463,
     "versionName": "7.9",
     "url": "https://t.me/droidmodhub/36"
+  },
+  "com.deniscerri.ytdl": {
+    "appName": "YTDLnis",
+    "versionCode": 109010104,
+    "versionName": "1.9.1.1",
+    "url": "https://t.me/droidmodhub/38"
   }
 }
