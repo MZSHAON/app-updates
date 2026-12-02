@@ -64,5 +64,11 @@
     "versionCode": 3128,
     "versionName": "3.1.28",
     "url": "https://t.me/droidmodhub/30"
+  },
+  "com.junkfood.seal": {
+    "appName": "Seal",
+    "versionCode": 11314,
+    "versionName": "1.13.1-(F-Droid)",
+    "url": "https://t.me/droidmodhub/32"
   }
 }
