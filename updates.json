@@ -58,5 +58,11 @@
     "versionCode": 318,
     "versionName": "6.6",
     "url": "https://t.me/droidmodhub/28"
+  },
+  "pdf.tap.scanner": {
+    "appName": "TapScanner",
+    "versionCode": 3128,
+    "versionName": "3.1.28",
+    "url": "https://t.me/droidmodhub/30"
   }
 }
