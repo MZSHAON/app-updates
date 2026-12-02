@@ -94,5 +94,11 @@
     "versionCode": 652,
     "versionName": "1.19.0",
     "url": "https://t.me/droidmodhub/40"
+  },
+  "com.github.libretube": {
+    "appName": "LibreTube",
+    "versionCode": 72,
+    "versionName": "32.1",
+    "url": "https://t.me/droidmodhub/42"
   }
 }
