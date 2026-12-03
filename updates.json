@@ -112,5 +112,11 @@
     "versionCode": 1000752,
     "versionName": "5.16.1",
     "url": "https://t.me/droidmodhub/46"
+  },
+  "com.zhiliaoapp.musically": {
+    "appName": "TikTok",
+    "versionCode": 2147483647,
+    "versionName": "48.2.0",
+    "url": "https://t.me/droidmodhub/48"
   }
 }
