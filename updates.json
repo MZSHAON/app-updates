@@ -118,5 +118,11 @@
     "versionCode": 2147483647,
     "versionName": "48.2.0",
     "url": "https://t.me/droidmodhub/48"
+  },
+  "com.tumblr": {
+    "appName": "Tumblr",
+    "versionCode": 1460801100,
+    "versionName": "46.8.1.100",
+    "url": "https://t.me/droidmodhub/52"
   }
 }
