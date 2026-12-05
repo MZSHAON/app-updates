@@ -136,5 +136,11 @@
     "versionCode": 2147483647,
     "versionName": "32.3.0",
     "url": "https://t.me/droidmodhub/56"
+  },
+  "com.adobe.lrmobile": {
+    "appName": "Lightroom",
+    "versionCode": 2147483647,
+    "versionName": "12.2.05",
+    "url": "https://t.me/droidmodhub/58"
   }
 }
