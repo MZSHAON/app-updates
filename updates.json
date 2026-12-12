@@ -178,5 +178,11 @@
     "versionCode": 537,
     "versionName": "20.14.0",
     "url": "https://t.me/droidmodhub/96"
+  },
+  "com.tenada.android": {
+    "appName": "TENADA",
+    "versionCode": 216,
+    "versionName": "6.6.2",
+    "url": "https://t.me/droidmodhub/98"
   }
 }
