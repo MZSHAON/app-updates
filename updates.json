@@ -190,5 +190,11 @@
     "versionCode": 30001003,
     "versionName": "3.0.1",
     "url": "https://t.me/droidmodhub/100"
+  },
+  "com.zombodroid.MemeGenerator": {
+    "appName": "Meme Generator",
+    "versionCode": 46886,
+    "versionName": "4.6886",
+    "url": "https://t.me/droidmodhub/102"
   }
 }
