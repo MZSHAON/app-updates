@@ -184,5 +184,11 @@
     "versionCode": 216,
     "versionName": "6.6.2",
     "url": "https://t.me/droidmodhub/98"
+  },
+  "com.nperf.tester": {
+    "appName": "nPerf",
+    "versionCode": 30001003,
+    "versionName": "3.0.1",
+    "url": "https://t.me/droidmodhub/100"
   }
 }
