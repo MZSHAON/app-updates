@@ -238,5 +238,11 @@
     "versionCode": 2147483647,
     "versionName": "18.2.5",
     "url": "https://t.me/droidmodhub/116"
+  },
+  "com.psiphon3.subscription": {
+    "appName": "Psiphon",
+    "versionCode": 2147483647,
+    "versionName": "2.8.25",
+    "url": "https://t.me/droidmodhub/118"
   }
 }
