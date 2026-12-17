@@ -232,5 +232,11 @@
     "versionCode": 602020,
     "versionName": "6.2.2",
     "url": "https://t.me/droidmodhub/114"
+  },
+  "com.bitsmedia.android.muslimpro": {
+    "appName": "Muslim Pro",
+    "versionCode": 2147483647,
+    "versionName": "18.2.5",
+    "url": "https://t.me/droidmodhub/116"
   }
 }
