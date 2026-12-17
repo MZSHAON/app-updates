@@ -220,5 +220,11 @@
     "versionCode": 660310,
     "versionName": "6.6 build 031",
     "url": "https://t.me/droidmodhub/110"
+  },
+  "org.peakfinder.area.alps": {
+    "appName": "PeakFinder",
+    "versionCode": 4110003,
+    "versionName": "4.11.0",
+    "url": "https://t.me/droidmodhub/112"
   }
 }
