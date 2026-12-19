@@ -244,5 +244,11 @@
     "versionCode": 2147483647,
     "versionName": "2.8.25",
     "url": "https://t.me/droidmodhub/118"
+  },
+  "com.digitalchemy.calculator.freedecimal": {
+    "appName": "Calculator Plus",
+    "versionCode": 20805050,
+    "versionName": "8.5.5",
+    "url": "https://t.me/droidmodhub/122"
   }
 }
