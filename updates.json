@@ -268,5 +268,11 @@
     "versionCode": 2147483647,
     "versionName": "6.24.5.0",
     "url": "https://t.me/droidmodhub/128"
+  },
+  "com.atpc": {
+    "appName": "AT Player",
+    "versionCode": 20261213,
+    "versionName": "20261213",
+    "url": "https://t.me/droidmodhub/130"
   }
 }
