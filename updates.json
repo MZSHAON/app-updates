@@ -274,5 +274,11 @@
     "versionCode": 20261213,
     "versionName": "20261213",
     "url": "https://t.me/droidmodhub/130"
+  },
+  "myrecorder.voicerecorder.voicememos.audiorecorder.recordingapp": {
+    "appName": "MyRecorder",
+    "versionCode": 10319,
+    "versionName": "1.02.65.1214",
+    "url": "https://t.me/droidmodhub/132"
   }
 }
