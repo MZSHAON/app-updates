@@ -298,5 +298,11 @@
     "versionCode": 280,
     "versionName": "6.10.2",
     "url": "https://t.me/droidmodhub/158"
+  },
+  "com.alphainventor.filemanager": {
+    "appName": "File Manager +",
+    "versionCode": 2403086,
+    "versionName": "3.8.6",
+    "url": "https://t.me/droidmodhub/160"
   }
 }
