@@ -376,5 +376,11 @@
     "versionCode": 20506,
     "versionName": "2.5.6",
     "url": "https://t.me/droidmodhub/218"
+  },
+  "com.rhmsoft.omnia": {
+    "appName": "Omnia",
+    "versionCode": 149,
+    "versionName": "1.8.7",
+    "url": "https://t.me/droidmodhub/220"
   }
 }
