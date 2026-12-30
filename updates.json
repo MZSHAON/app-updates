@@ -418,5 +418,11 @@
     "versionCode": 2581000,
     "versionName": "2.5.8.1",
     "url": "https://t.me/droidmodhub/235"
+  },
+  "invoice.invoicemaker.estimatemaker.billingapp": {
+    "appName": "Invoice Maker",
+    "versionCode": 10249,
+    "versionName": "1.02.77.1221",
+    "url": "https://t.me/droidmodhub/237"
   }
 }
