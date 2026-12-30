@@ -382,5 +382,11 @@
     "versionCode": 149,
     "versionName": "1.8.7",
     "url": "https://t.me/droidmodhub/220"
+  },
+  "com.moonly.android": {
+    "appName": "Moonly",
+    "versionCode": 332,
+    "versionName": "1.0.332",
+    "url": "https://t.me/droidmodhub/225"
   }
 }
