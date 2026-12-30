@@ -412,5 +412,11 @@
     "versionCode": 7200,
     "versionName": "7.2",
     "url": "https://t.me/droidmodhub/233"
+  },
+  "videoeditor.videorecorder.screenrecorder": {
+    "appName": "XRecorder",
+    "versionCode": 2581000,
+    "versionName": "2.5.8.1",
+    "url": "https://t.me/droidmodhub/235"
   }
 }
