@@ -442,5 +442,11 @@
     "versionCode": 9056,
     "versionName": "6.2.0.1",
     "url": "https://t.me/droidmodhub/243"
+  },
+  "com.camscanner.documentscanner.pdfscanner.textscanner.photos.scanner": {
+    "appName": "PDF Scanner",
+    "versionCode": 175,
+    "versionName": "7.0.5",
+    "url": "https://t.me/droidmodhub/245"
   }
 }
