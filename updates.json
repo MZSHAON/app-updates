@@ -400,5 +400,11 @@
     "versionCode": 20000024,
     "versionName": "2.0.24",
     "url": "https://t.me/droidmodhub/229"
+  },
+  "com.pittvandewitt.wavelet": {
+    "appName": "Wavelet",
+    "versionCode": 261201,
+    "versionName": "26.12",
+    "url": "https://t.me/droidmodhub/231"
   }
 }
