@@ -394,5 +394,11 @@
     "versionCode": 20261222,
     "versionName": "6.8.69",
     "url": "https://t.me/droidmodhub/227"
+  },
+  "com.simplemobilephotoresizer": {
+    "appName": "Photo & Picture Resizer",
+    "versionCode": 20000024,
+    "versionName": "2.0.24",
+    "url": "https://t.me/droidmodhub/229"
   }
 }
